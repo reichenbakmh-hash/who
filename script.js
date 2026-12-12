@@ -14,6 +14,8 @@ let corpseFound = false;
 let chronologieSeen = false;
 let heavyNoteUnlocked = false;
 let monologueBusy = false;
+let bureauBusy = false;
+const chronoOpen = new Set();
 
 document.addEventListener('click', () => { skipCurrent = true; }, true);
 
@@ -353,6 +355,7 @@ function startGame(){
   scheduleGhosts();
   startAmbientHorror();
   updateHomeAffordances();
+  setTimeout(()=>{ if (window.Bureau) Bureau.preload(); }, 4000);
 }
 
 function scheduleClock(){
@@ -528,26 +531,45 @@ function switchTab(name){
   if (name === 'chronologie') renderChronologie();
 }
 
-function tryPassword(){
+async function tryPassword(){
+  if (bureauBusy) return;
   const val = document.getElementById('pwInput').value.trim().toLowerCase();
   const err = document.getElementById('pwError');
   if (val === 'milo' || val === 'chien'){
+    if (unlocked){
+      err.style.color = '#8fae3c';
+      err.textContent = 'Déjà déverrouillé.';
+      switchTab('preuves');
+      return;
+    }
     unlocked = true;
+    bureauBusy = true;
     err.style.color = '#8fae3c';
     err.textContent = 'Déverrouillé.';
-    const tab = document.getElementById('preuvesTab');
-    tab.disabled = false;
-    tab.textContent = '📁 preuves';
-    renderPreuves();
     glitchPulse(300);
     ensureAudio(); jumpNoise();
-    setTier(3);
-    scheduleCorpseDiscovery();
-    updateHomeAffordances();
+    stopAmbientHorror();
+    document.getElementById('pwInput').blur();
+    try { await Bureau.enter(); } catch (e) { console.warn(e); }
+    afterBureau();
   } else {
     err.style.color = '#b3261e';
     err.textContent = 'Mot de passe incorrect.';
   }
+}
+
+/* retour du poste de Lily : les preuves passent dans le téléphone */
+function afterBureau(){
+  bureauBusy = false;
+  const tab = document.getElementById('preuvesTab');
+  tab.disabled = false;
+  tab.textContent = '📁 preuves';
+  renderPreuves();
+  startAmbientHorror();
+  switchTab('preuves');
+  setTier(3);
+  scheduleCorpseDiscovery();
+  updateHomeAffordances();
 }
 
 function goToChronologieOrHint(){
@@ -577,12 +599,18 @@ function renderPreuves(){
   `;
 }
 
-function openLightbox(caption, imgSrc){
+function openLightbox(caption, imgSrc, title){
+  const frame = document.querySelector('.lightboxFrame');
+  const titleEl = document.getElementById('lightboxTitle');
   document.getElementById('lightbox').classList.remove('hidden');
   document.querySelector('.lightboxCaption').textContent = caption;
   const img = document.getElementById('lightboxImg');
   if (imgSrc){ img.src = imgSrc; img.classList.remove('hidden'); }
   else { img.removeAttribute('src'); img.classList.add('hidden'); }
+  /* sans image : on lit un texte, le cadre s'adapte */
+  frame.classList.toggle('textMode', !imgSrc);
+  if (title){ titleEl.textContent = title; titleEl.classList.remove('hidden'); }
+  else { titleEl.textContent = ''; titleEl.classList.add('hidden'); }
 }
 function closeLightbox(){
   document.getElementById('lightbox').classList.add('hidden');
@@ -785,32 +813,44 @@ function renderChronologie(){
   const c = document.getElementById('chronologieContent');
   c.innerHTML = '';
   CHRONOLOGIE.forEach((item, idx)=>{
+    const open = chronoOpen.has(idx);
     const block = document.createElement('div');
     block.className = 'chronoBlock';
     block.innerHTML = `
       <div class="lbl">${item.time}</div>
       <div class="chronoClaim">${item.claim}</div>
-      <button class="chronoToggle" data-idx="${idx}">recouper ↓</button>
-      <div class="chronoReveal hidden" id="chronoReveal${idx}">${item.reveal}</div>
+      <button class="chronoToggle" data-idx="${idx}">${open ? 'recoupé ✓' : 'recouper ↓'}</button>
+      ${item.proof ? `<button class="proofLink" data-proof="${idx}">revoir la preuve</button>` : ''}
+      <div class="chronoReveal${open ? '' : ' hidden'}" id="chronoReveal${idx}">${item.reveal}</div>
     `;
     c.appendChild(block);
   });
   c.querySelectorAll('.chronoToggle').forEach(btn=>{
     btn.addEventListener('click', ()=>{
-      const idx = btn.dataset.idx;
+      const idx = Number(btn.dataset.idx);
       const rev = document.getElementById('chronoReveal'+idx);
       rev.classList.toggle('hidden');
-      btn.textContent = rev.classList.contains('hidden') ? 'recouper ↓' : 'recoupé ✓';
+      const nowOpen = !rev.classList.contains('hidden');
+      if (nowOpen) chronoOpen.add(idx); else chronoOpen.delete(idx);
+      btn.textContent = nowOpen ? 'recoupé ✓' : 'recouper ↓';
       ensureAudio(); ding();
       maybeUnlockHeavyNote();
+    });
+  });
+  /* retour direct à la preuve : l'élément s'ouvre par-dessus, la chronologie reste telle quelle dessous */
+  c.querySelectorAll('.proofLink').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const p = CHRONOLOGIE[Number(btn.dataset.proof)].proof;
+      ensureAudio(); ding();
+      if (p.img) openLightbox(p.caption, p.img);
+      else openLightbox(p.text, null, p.title);
     });
   });
 }
 
 function maybeUnlockHeavyNote(){
   if (heavyNoteUnlocked) return;
-  const allOpen = Array.from(document.querySelectorAll('.chronoReveal')).every(el => !el.classList.contains('hidden'));
-  if (!allOpen) return;
+  if (chronoOpen.size < CHRONOLOGIE.length) return;
   heavyNoteUnlocked = true;
   JOURNAL.push(HEAVY_MEMORY_NOTE);
   showNotif('Un souvenir remonte. Un nouveau mémo est apparu.');

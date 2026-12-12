@@ -2,8 +2,10 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Les Derniers Échos de Lily</title>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="bureau.css">
 </head>
 <body>
 
@@ -170,6 +172,7 @@
     <div class="lightboxFrame">
       <img id="lightboxImg" class="hidden" alt="">
       <div class="photoNoise"></div>
+      <div class="lightboxTitle hidden" id="lightboxTitle"></div>
       <div class="lightboxCaption"></div>
       <button class="lightboxClose" onclick="closeLightbox()">✕</button>
     </div>
@@ -180,6 +183,26 @@
   <div id="innerVoice" class="hidden">
     <div id="innerVoiceText"></div>
   </div>
+</div>
+
+<div id="bureau" class="hidden">
+  <div id="bureauGL"></div>
+  <div id="bureauBoot" class="hidden"></div>
+  <div id="bureauHint" class="hidden">toucher l'ordinateur</div>
+  <div id="bureauDesk" class="hidden">
+    <div class="deskBar"><span>POSTE DE LILY</span><span>03:12</span></div>
+    <div class="deskIcons">
+      <button class="deskIcon" data-file="memo"><span class="ico ico-audio"></span><span>memo_<wbr>vocal_0007</span></button>
+      <button class="deskIcon" data-file="note"><span class="ico ico-txt"></span><span>residence_<wbr>secours.txt</span></button>
+      <button class="deskIcon" data-file="mars"><span class="ico ico-dir"></span><span>sauvegarde_<wbr>mars</span></button>
+    </div>
+    <div id="deskWindow" class="hidden">
+      <div class="winBar"><span id="winTitle"></span><button id="winClose" aria-label="fermer">✕</button></div>
+      <div class="winBody" id="winBody"></div>
+    </div>
+    <button id="deskExit" disabled>revenir au téléphone (0/3)</button>
+  </div>
+  <div id="bureauFade"></div>
 </div>
 
 <div id="dayTransition" class="hidden">
@@ -197,6 +220,6 @@
 
 <script src="story.js"></script>
 <script src="script.js"></script>
+<script src="bureau.js"></script>
 </body>
                                                                  </html>
-

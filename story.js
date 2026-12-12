@@ -1,90 +1,90 @@
 const INTRO = {
   s1: [
     "Lily est morte lundi.",
-    "Suicide, ils disent. Sa mère a pleuré, son père a serré les dents, tout le monde a hoché la tête. Moi j'ai rien dit.",
-    "Parce que je la connaissais. Lily ne se serait jamais jetée. Lily avait peur du vide. Elle vérifiait toujours le fond de son verre avant de boire.",
-    "Alors non. Je n'y crois pas. Mais j'ai la flemme d'expliquer aux gens."
+    "Suicide, ils disent. Sa mère a pleuré, son père n'a rien dit, tout le monde a hoché la tête. Moi non plus, je n'ai rien dit.",
+    "Je la connaissais. Lily ne se serait jamais jetée. Elle avait peur du vide. Elle vérifiait toujours le fond de son verre avant de boire.",
+    "Alors non, je n'y crois pas. Mais je n'ai pas envie de l'expliquer aux gens."
   ],
   s2: [
-    "Hier soir, j'ai pris mon téléphone pour commander à manger. Et j'ai vu ses comptes. Encore ouverts.",
-    "Elle me l'avait emprunté, y a trois jours, pour checker un message. Elle était pressée, elle a rendu le tel sans se déconnecter.",
-    "J'ai regardé l'écran cinq minutes.",
+    "Hier soir, j'ai pris mon téléphone pour commander à manger. Ses comptes étaient encore ouverts.",
+    "Elle me l'avait emprunté trois jours avant, pour vérifier un message. Elle était pressée. Elle me l'a rendu sans se déconnecter.",
+    "Je suis restée cinq minutes à regarder l'écran.",
     "Mon pouce au-dessus de l'icône.",
-    "Un geste et je rentre. Un geste et je trahis tout ce qu'on m'a appris sur le respect des morts.",
+    "Entrer, c'est trahir tout ce qu'on m'a appris sur les morts.",
     "Je suis entrée."
   ],
   s3: [
-    "Ses DM sont presque vides. Elle a tout supprimé. Les conversations, les vocaux, les photos. Des trous.",
-    "Mais pas tout à fait tout.",
-    "Y'a un message. Envoyé le jour même, à 13h47. Pas de destinataire. Un brouillon. Un seul mot :",
+    "Ses messages sont presque vides. Elle a tout supprimé : les conversations, les vocaux, les photos. Il reste des trous.",
+    "Mais pas tout.",
+    "Un message, envoyé le jour même à 13h47. Pas de destinataire. Un brouillon, un seul mot :",
     "« Pardon. »",
     "Pardon à qui ? Pour quoi ?",
-    "Juste en dessous, y'a une story archivée. Une photo floue d'une fenêtre. On voit une silhouette floue. Pas la sienne.",
-    "Je l'ai jamais vue cette photo."
+    "Juste en dessous, une story archivée. Une fenêtre, floue, et une silhouette derrière la vitre. Pas la sienne.",
+    "Je n'avais jamais vu cette photo."
   ],
   s4: [
-    "Plus je gratte, plus je me dis qu'elle a laissé tout ça ouvert exprès. Pour que quelqu'un vienne.",
+    "Plus je cherche, plus j'ai l'impression qu'elle a laissé tout ça ouvert exprès. Pour que quelqu'un vienne.",
     "Pour que je vienne.",
-    "Et là, en bas de l'écran, le statut s'affiche.",
+    "En bas de l'écran, un statut s'affiche.",
     "« Actif·ve il y a 2 minutes. »",
-    "Je suis seule chez moi. Toute seule.",
-    "Le compte est sur mon téléphone. Pas sur le sien.",
+    "Je suis seule chez moi.",
+    "Le compte est sur mon téléphone, pas sur le sien.",
     "Alors qui ?"
   ],
   qui: "QUI ?",
   s5: [
-    "Le téléphone vibre dans ma main. Une seule fois. Pas une notification. Pas un message. Juste une vibration. Comme si quelqu'un avait tapé du doigt sur l'écran de l'autre côté.",
+    "Le téléphone vibre dans ma main. Une seule fois. Ce n'est pas une notification. On dirait un doigt qui tape sur la vitre, de l'autre côté.",
     "Je le pose sur la table.",
     "Je recule ma chaise.",
-    "La terreur me frappe. Non non non, c'est sans doute le manque de sommeil, me dis-je.",
-    "Le bruit du bois sur le carrelage. Trop fort. J'ai sursauté pour un bruit de chaise. Je suis ridicule.",
-    "Je le reprends.",
+    "Non. C'est le manque de sommeil. Je dors mal depuis lundi.",
+    "La chaise a raclé le carrelage, trop fort. J'ai sursauté pour un bruit de chaise. Je suis ridicule.",
+    "Je reprends le téléphone.",
     "L'écran est toujours allumé. Le statut est passé de « Actif il y a 2 minutes » à « Actif à l'instant »."
   ],
   s6: [
-    "Ma main tremble. Pas un frémissement. Un vrai tremblement, celui qui secoue l'épaule jusqu'à l'omoplate. Je pose mon autre main dessus pour le calmer. Je sens mes doigts glacés sur ma propre peau.",
-    "J'ai peur..",
+    "Ma main tremble. Je pose l'autre dessus pour la tenir, et mes doigts sont glacés.",
+    "J'ai peur.",
     "Ça va. C'est un bug.",
-    "C'est son compte qui tourne en boucle parce qu'il est connecté sur deux appareils. Ça arrive. C'est technique.",
+    "Le compte est ouvert sur deux appareils, il se met à jour en boucle. Ça arrive. C'est technique.",
     "Je le sais. Je le crois. Pendant trois secondes."
   ],
   s7: [
     "— Lily ?",
-    "J'ai dit ça tout haut. Je ne sais pas pourquoi. Dans le silence de mon appartement. Ma voix a buté sur son prénom, elle est sortie plus aiguë que prévu.",
-    "Réponse.",
-    "Aucune."
+    "Je l'ai dit tout haut, sans savoir pourquoi. Dans l'appartement silencieux, ma voix a buté sur son prénom et elle est sortie trop aiguë.",
+    "Pas de réponse.",
+    "Rien."
   ],
   s8: [
-    "Je rouvre Messenger. La liste des conversations s'affiche. Tout est gris, vide, mort. Sauf une.",
-    "Une nouvelle bulle. Pas un message. Juste une bulle de texte vide. Le petit rond gris qui indique que quelqu'un tape."
+    "J'ouvre Messenger. La liste des conversations est grise, vide. Sauf une.",
+    "Une nouvelle bulle, sans texte. Juste le petit rond gris de quelqu'un qui est en train d'écrire."
   ],
-  s8b: ["Quelqu'un tape.", "Comment ça ?", "QUELQU'UN TAPE..."],
+  s8b: ["Quelqu'un écrit.", "Comment ça ?", "QUELQU'UN ÉCRIT..."],
   s9: [
-    "Je fixe l'écran. Mes yeux brûlent. Je ne cligne pas. Je ne respire plus. J'étouffe, j'ai le vertige.",
-    "Trois petits points. Ils apparaissent. Disparaissent. Réapparaissent.",
-    "Pendant dix secondes. Vingt. Trente. J'ai perdu le compte.",
-    "J'ai la nausée. Pas métaphorique. La vraie. Celle qui remonte du ventre et pique le fond de la gorge. Mon cerveau hurle de poser ce téléphone, de l'éteindre, de le jeter contre le mur, j'ai peur j'ai envie de m'enfuir, pleurer.",
-    "Mais mes doigts ne bougent pas.",
-    "Les trois points disparaissent.",
+    "Je fixe l'écran. Mes yeux piquent, je ne cligne plus.",
+    "Trois petits points. Ils apparaissent, disparaissent, reviennent.",
+    "Dix secondes. Vingt. Trente. J'ai arrêté de compter.",
+    "J'ai envie de vomir, pour de vrai. Ça monte du ventre jusqu'au fond de la gorge. Je devrais poser ce téléphone, le jeter contre le mur.",
+    "Mes doigts ne bougent pas.",
+    "Les points disparaissent.",
     "Un message s'affiche.",
-    "Pas un mot. Pas une phrase.",
+    "Pas de texte.",
     "Une photo."
   ],
   s10: [
-    "C'est mon salon. Pris de l'extérieur. La fenêtre. Avec la lumière allumée. Et moi, assise à la table, le téléphone à la main, le dos voûté.",
-    "Je relève la tête. En une seconde. Comme un animal apeuré.",
+    "C'est mon salon, vu de l'extérieur. La fenêtre, la lumière allumée. Et moi à la table, le téléphone à la main, le dos voûté.",
+    "Je relève la tête d'un coup.",
     "Le rideau bouge.",
-    "Pas le vent. Les rideaux sont fermés. Mais celui de gauche, juste à côté de la poignée, il frémit sur quelques centimètres.",
-    "Et j'entends un bruit.",
+    "Pas à cause du vent, les fenêtres sont fermées. Celui de gauche, près de la poignée, remue de quelques centimètres.",
+    "Et puis un bruit.",
     "Devant ma porte d'entrée.",
-    "Un grattement. Lent. Régulier. Comme une clé qu'on introduit dans la serrure, mais sans la tourner.",
+    "Un grattement. Lent, régulier. Quelqu'un met une clé dans la serrure sans la tourner.",
     "Sur l'écran, le statut change une dernière fois.",
     "« Écrit un message... »"
   ],
   s11: [
-    "Je veux poser le téléphone. Je veux me lever. Je veux courir. Je veux m'en aller. Je ne peux même pas appeler à l'aide ou sortir un son de ma bouche. La peur me fait perdre mes moyens.",
-    "Mais l'écran s'éclaire.",
-    "Un message. Juste une ligne."
+    "Je voudrais poser le téléphone, me lever, courir. Je n'arrive même pas à crier. Ma gorge est fermée.",
+    "Puis l'écran s'allume.",
+    "Un message. Une seule ligne."
   ],
   door: "La porte s'ouvre..."
 };
@@ -163,11 +163,11 @@ const INSTA_STORY_IMG = "assets/img/insta/story_fenetre.jpg";
 const JOURNAL = [
   { date:"2 mars", text:"Rien de spécial aujourd'hui. Antoine est passé, on a regardé un film. Milo a dormi sur mes pieds toute la soirée." },
   { date:"12 mars", text:"Milo n'est pas rentré depuis deux jours. J'ai fait le tour du quartier, rien. Ce n'est pas son genre de s'éloigner." },
-  { date:"15 mars", text:"J'ai retrouvé le collier de Milo devant ma porte ce matin. Propre. Posé, pas tombé. Quelqu'un l'a mis là, exprès, pour que je le voie." },
-  { date:"17 mars", text:"Je n'arrive plus à dormir. J'entends des pas dans l'allée, toujours vers 2h. Antoine dit que j'invente. Peut-être. J'espère de toutes mes forces qu'il a raison." },
-  { date:"19 mars", text:"Le mot de passe de mon vieux disque, c'est le nom de Milo. Je le note ici au cas où j'oublierais — je n'oublie jamais rien en ce moment, mais tout se brouille." },
-  { date:"22 mars", text:"Antoine dit qu'il va rester dormir sur mon canapé quelques jours, pour me rassurer. Je ne sais pas si ça me rassure. Je ne sais plus qui a peur de qui." },
-  { date:"24 mars", text:"Je n'écris plus ça pour me souvenir. J'écris ça pour qu'on retrouve quelque chose après. Si quelqu'un lit ceci —", glitch:true }
+  { date:"15 mars", text:"J'ai retrouvé le collier de Milo devant ma porte ce matin. Propre. Posé, pas tombé. Quelqu'un l'a mis là exprès, pour que je le voie." },
+  { date:"17 mars", text:"Je n'arrive plus à dormir. J'entends des pas dans l'allée, toujours vers 2h. Antoine dit que j'invente. Peut-être. J'espère qu'il a raison." },
+  { date:"19 mars", text:"Le mot de passe de mon vieux disque, c'est le nom de Milo. Je le note ici au cas où j'oublierais. Je n'oublie rien en ce moment, mais tout se brouille." },
+  { date:"22 mars", text:"Antoine va dormir sur mon canapé quelques jours, pour me rassurer. Je ne suis pas sûre que ça me rassure. Je ne sais plus qui a peur de qui." },
+  { date:"24 mars", text:"Je n'écris plus pour me souvenir. J'écris pour qu'on retrouve quelque chose après. Si quelqu'un lit ceci —", glitch:true }
 ];
 
 const PHOTOS = [
@@ -206,71 +206,70 @@ const ENDING = {
    Paliers 2 à 4 : messages fantômes plus explicites, adresse directe. */
 const GHOST_LINES_T2 = [
   "je suis dans ta rue.",
-  "j'ai vu ta lumière s'éteindre puis se rallumer.",
+  "ta lumière s'est éteinte, puis rallumée.",
   "tu ne dors plus, hein.",
   "j'ai posé la main sur ta porte ce soir.",
-  "continue de chercher. ça me plaît.",
-  "elle te regarde à travers moi.",
-  "tu sens le froid dans ton dos ?",
-  "j'entends ta respiration d'ici."
+  "continue de chercher.",
+  "je t'entends respirer d'ici.",
+  "pourquoi tu as ouvert son compte ?"
 ];
 const GHOST_LINES_T3 = [
-  "tu as trouvé les preuves. bravo. maintenant arrête.",
+  "tu as trouvé les preuves. arrête maintenant.",
   "je connais ton adresse depuis toujours.",
   "regarde par la fenêtre.",
-  "je suis juste derrière la vitre.",
-  "ferme ce dossier ou je viens le fermer moi-même.",
+  "je suis derrière la vitre.",
+  "ferme ce dossier.",
   "elle m'a supplié aussi, au début.",
   "tu trembles. je le sais sans te voir."
 ];
 const GHOST_LINES_T4 = [
   "tu sais déjà qui je suis.",
   "arrête de me chercher dehors.",
-  "regarde tes propres mains.",
+  "regarde tes mains.",
   "je n'ai jamais quitté cette maison.",
   "pardon à qui, déjà ?",
   "on est seules toutes les deux, depuis le début.",
-  "rejoins-la."
+  "viens."
 ];
 
 /* ---------- Monologues internes : l'envie d'arrêter, avant de continuer ---------- */
 const INNER_MONOLOGUE = {
   2: [
-    "Mon cœur cogne trop fort, trop vite, contre mes côtes. Je pourrais fermer l'appli. Éteindre le téléphone. Faire comme si j'avais jamais rien vu.",
-    "Reposer le sujet. Laisser les gens croire au suicide. Laisser Lily reposer, en paix ou en morceaux, peu importe, du moment que j'arrête de trembler comme ça.",
-    "Je pourrais. C'est facile. Il suffit de ne plus regarder l'écran.",
-    "Mais mes doigts rouvrent déjà l'appli avant même que j'aie fini de me le dire.",
+    "Mon cœur cogne trop vite. Je pourrais fermer l'appli, éteindre le téléphone, faire comme si je n'avais rien vu.",
+    "Laisser les gens croire au suicide. Laisser Lily tranquille. Arrêter de trembler.",
+    "Il suffirait de ne plus regarder l'écran.",
+    "Mais mes doigts ont déjà rouvert l'appli.",
     "Je continue."
   ],
   3: [
-    "Le téléphone tombe sur mes genoux, mes mains ne le tiennent plus. Je reste pliée en deux, à respirer par la bouche, l'air qui ne rentre pas assez vite.",
-    "J'ai envie de tout supprimer. L'appli, le compte, les preuves, tout. Faire disparaître ce que j'ai trouvé, comme si ça pouvait faire disparaître ce que ça veut dire.",
-    "Une part de moi voudrait juste dormir. Ne plus rien savoir. Redevenir celle qui, hier encore, croyait que c'était un suicide et rien d'autre.",
-    "Mais je pense au fond de son verre, qu'elle vérifiait toujours. Je pense à ce mot, « Pardon », qui n'était adressé à personne. Ou à moi.",
+    "Le téléphone glisse sur mes genoux. Je me plie en deux, la bouche ouverte. L'air n'arrive pas assez vite.",
+    "J'ai envie de tout supprimer. L'appli, le compte, les preuves. Comme si ça effaçait ce que ça veut dire.",
+    "Je voudrais juste dormir. Redevenir celle qui croyait encore, hier, que c'était un suicide et rien d'autre.",
+    "Mais je repense au fond de son verre, qu'elle vérifiait toujours. Et à ce « Pardon » sans destinataire. Ou dont j'étais peut-être la destinataire.",
     "Je ramasse le téléphone. Je rouvre le dossier."
   ],
   4: [
-    "Il y a un homme mort maintenant. Un homme mort, une femme morte, et moi au milieu, qui ne comprends plus dans quel ordre les choses sont arrivées.",
-    "Je voudrais courir. Sortir en pyjama et courir jusqu'à ce que mes poumons brûlent, jusqu'à ne plus penser à rien.",
-    "Mais mes jambes ne bougent pas. Elles ne bougent jamais, dans ces moments-là. Comme si une partie de moi savait déjà qu'il n'y a nulle part où courir.",
-    "Alors je reste assise, les genoux remontés contre la poitrine. Et je continue de chercher, parce que m'arrêter maintenant serait pire que de savoir."
+    "Il y a un homme mort maintenant. Un homme, une femme, et moi au milieu, qui ne sais plus dans quel ordre tout est arrivé.",
+    "Je voudrais sortir en pyjama et courir jusqu'à ne plus pouvoir.",
+    "Mes jambes ne bougent pas. Elles ne bougent jamais dans ces moments-là.",
+    "Je reste assise, les genoux contre la poitrine. Je continue de chercher. M'arrêter maintenant serait pire que savoir."
   ]
 };
 
 /* ---------- Application "Portier" (caméra de l'entrée) — signes de présence ---------- */
 const DOORBELL_EVENTS = [
-  { tier:1, time:"02:47", desc:"Mouvement détecté. Un chat, probablement. On distingue à peine une forme basse qui traverse l'allée.", img:"assets/img/portier/tier1.jpg" },
-  { tier:2, time:"03:10", desc:"Mouvement détecté. Une silhouette reste immobile près du portail pendant plus de quatre minutes, sans avancer.", img:"assets/img/portier/tier2.jpg" },
-  { tier:3, time:"03:58", desc:"Mouvement détecté. La silhouette fixe directement la caméra. Elle ne bouge pas quand le flash infrarouge s'allume.", img:"assets/img/portier/tier3.jpg" },
-  { tier:4, time:"04:12", desc:"Mouvement détecté à l'intérieur. Pas à la porte : dans le salon, filmé depuis un angle qui ne correspond à aucune caméra installée chez moi.", img:"assets/img/portier/tier4.jpg" }
+  { tier:1, time:"02:47", desc:"Mouvement détecté. Un chat, probablement. Une forme basse traverse l'allée, à peine visible.", img:"assets/img/portier/tier1.jpg" },
+  { tier:2, time:"03:10", desc:"Mouvement détecté. Une silhouette reste immobile près du portail pendant plus de quatre minutes.", img:"assets/img/portier/tier2.jpg" },
+  { tier:3, time:"03:58", desc:"Mouvement détecté. La silhouette regarde la caméra. Elle ne bouge pas quand le flash infrarouge s'allume.", img:"assets/img/portier/tier3.jpg" },
+  { tier:4, time:"04:12", desc:"Mouvement détecté à l'intérieur, dans le salon. L'angle de prise de vue ne correspond à aucune caméra installée chez moi.", img:"assets/img/portier/tier4.jpg" }
 ];
 
 /* ---------- Contenu débloqué jour par jour ---------- */
 const DAY_TRANSITIONS = {
-  2:"JOUR 2 — je n'ai pas dormi longtemps.",
-  3:"JOUR 3 — les bruits ne s'arrêtent plus, même le jour.",
+  2:"JOUR 2 — je n'ai pas beaucoup dormi.",
+  3:"JOUR 3 — les bruits continuent, même en plein jour.",
   4:"JOUR 4 — plus personne ne me répond.",
-  5:"JOUR 5 — je crois que je touche le fond de tout ça."
+  5:"JOUR 5 — je crois que je touche le fond."
 };
 
 const DAY_CONTENT = {
@@ -279,15 +278,15 @@ const DAY_CONTENT = {
       { from:"them", text:"j'ai vu quelqu'un traîner devant chez toi hier soir, t'étais pas là ?", time:"mar. 08:40" },
       { from:"me", text:"si si. j'étais là. j'ai rien vu.", time:"mar. 08:44" }
     ],
-    journal:{ date:"jour 2 — matin", author:"moi", text:"Des empreintes dans la terre meuble devant ma porte, ce matin. Je n'ai pas réussi à dire si elles partaient de chez moi ou si elles y menaient." },
-    photo:{ desc:"empreintes de pas devant l'entrée", meta:"jour 2 — je n'ai pas vérifié le sens dans lequel elles allaient", img:"assets/img/photos/empreintes.jpg" }
+    journal:{ date:"jour 2 — matin", author:"moi", text:"Des empreintes dans la terre devant ma porte, ce matin. Impossible de savoir si elles partent de chez moi ou si elles y arrivent." },
+    photo:{ desc:"empreintes de pas devant l'entrée", meta:"jour 2 — je n'ai pas vérifié dans quel sens elles allaient", img:"assets/img/photos/empreintes.jpg" }
   },
   3:{
     antoineMsgs:[
       { from:"them", text:"tu réponds plus, ça m'inquiète. je peux passer ce soir ?", time:"mer. 19:02" },
       { from:"me", text:"non. pas ce soir. je dois faire un truc, seule.", time:"mer. 19:10" }
     ],
-    journal:{ date:"jour 3 — soir", author:"moi", text:"Je n'arrive plus à dire précisément ce que j'ai fait hier soir entre 23h et une heure du matin. Ce n'est sans doute rien. Je devais juste être fatiguée." },
+    journal:{ date:"jour 3 — soir", author:"moi", text:"Je n'arrive plus à dire ce que j'ai fait hier soir entre 23h et 1h du matin. Rien de grave, sûrement. J'étais fatiguée." },
     photo:{ desc:"la serrure de ma propre porte, rayée de l'intérieur", meta:"jour 3 — comme si quelqu'un l'avait forcée depuis chez moi", img:"assets/img/photos/serrure.jpg" }
   },
   4:{
@@ -295,18 +294,18 @@ const DAY_CONTENT = {
       { from:"them", text:"je vais vérifier un truc chez toi ce soir, j'ai un mauvais pressentiment", time:"jeu. 22:15" },
       { from:"system", text:"Aucune réponse depuis. Dernière connexion affichée : jeu. 22:41.", time:"" }
     ],
-    journal:{ date:"jour 4", author:"moi", text:"Je ne devrais pas me sentir soulagée. Mais depuis qu'Antoine ne répond plus, la maison me paraît presque calme. Je ne comprends pas pourquoi j'ai pensé ce mot : soulagée." }
+    journal:{ date:"jour 4", author:"moi", text:"Je ne devrais pas me sentir soulagée. Depuis qu'Antoine ne répond plus, la maison est presque calme. Je ne sais pas pourquoi ce mot m'est venu : soulagée." }
   },
   5:{
-    journal:{ date:"jour 5", author:"moi", text:"J'ai relu toutes mes notes dans l'ordre, cette nuit, une par une. Ce n'est plus une enquête. C'est un alibi que je me construis à moi-même, et il ne tient plus." }
+    journal:{ date:"jour 5", author:"moi", text:"J'ai relu toutes mes notes cette nuit, dans l'ordre. Ce n'est plus une enquête. Je me fabrique un alibi, et il ne tient pas." }
   }
 };
 
 /* ---------- Découverte du cadavre (après déverrouillage des preuves) ---------- */
 const CORPSE_DISCOVERY = {
   notif:"Alerte quartier : un corps a été retrouvé près du parc.",
-  journal:{ date:"jour 4 — actualité locale", author:"article", text:"Le corps d'un homme a été découvert ce matin près du parc, non loin de son domicile. La police évoque une chute ou une agression, sans certitude. Un blouson militaire vert, déchiré à la manche, a été retrouvé à quelques mètres — le même modèle que celui identifié sur la photo prise devant chez Lily." },
-  photo:{ desc:"coupure d'article — corps retrouvé près du parc", meta:"la veste décrite est identique à celle qu'Antoine portait dans presque toutes ses stories. Identique à la mienne aussi, achetée le même jour que la sienne, au même vide-dressing.", img:"assets/img/photos/article_corps.jpg" }
+  journal:{ date:"jour 4 — actualité locale", author:"article", text:"Le corps d'un homme a été découvert ce matin près du parc, non loin de son domicile. La police évoque une chute ou une agression, sans certitude. Un blouson militaire vert, déchiré à la manche, a été retrouvé à quelques mètres. C'est le même modèle que celui de la photo prise devant chez Lily." },
+  photo:{ desc:"coupure d'article — corps retrouvé près du parc", meta:"la veste décrite est identique à celle qu'Antoine portait dans presque toutes ses stories. Identique à la mienne aussi : achetée le même jour que la sienne, au même vide-dressing.", img:"assets/img/photos/article_corps.jpg" }
 };
 
 /* ---------- Reconstitution finale : la chronologie qui se retourne ---------- */
@@ -314,28 +313,33 @@ const CORPSE_DISCOVERY = {
 const CHRONOLOGIE = [
   {
     time:"13h47, le jour même",
-    claim:"Je croyais que ce brouillon — « Pardon. » — avait été tapé par Lily, pour quelqu'un qu'elle n'osait pas nommer.",
-    reveal:"Mais à 13h47 ce jour-là, c'est moi qui avais son téléphone dans la main. J'avais oublié. Ou j'avais préféré oublier."
+    claim:"Je croyais que Lily avait tapé ce brouillon, « Pardon. », pour quelqu'un qu'elle n'osait pas nommer.",
+    reveal:"À 13h47 ce jour-là, c'est moi qui avais son téléphone en main. Je l'avais oublié. Ou j'avais préféré l'oublier.",
+    proof:{ title:"Brouillon — 13h47, le jour même", text:"« Pardon. »" }
   },
   {
     time:"le collier de Milo",
-    claim:"Je croyais qu'on l'avait posé devant sa porte pour l'intimider, un avertissement laissé par un rôdeur.",
-    reveal:"Le fermoir était cassé exactement comme le jour où c'est moi qui l'avais détaché du cou de Milo, des semaines plus tôt. Je n'ai aucun souvenir de l'avoir reposé là. Mais mes mains, elles, semblent s'en souvenir."
+    claim:"Je croyais qu'on l'avait posé devant sa porte pour lui faire peur, un avertissement laissé par un rôdeur.",
+    reveal:"Le fermoir était cassé exactement comme quand je l'avais détaché du cou de Milo, des semaines plus tôt. Je ne me souviens pas de l'avoir reposé là. Mes mains, elles, ont l'air de s'en souvenir.",
+    proof:{ caption:"Milo, collier rouge — disparu le 12 mars", img:"assets/img/photos/milo.jpg" }
   },
   {
     time:"la veste sur la photo",
     claim:"Je croyais reconnaître la veste d'Antoine devant chez Lily, la veille de sa mort.",
-    reveal:"On a acheté la même, toutes les deux, au même vide-dressing de janvier — Lily l'a même écrit une fois, en riant, dans une story. J'ai gardé la mienne au fond du placard depuis. Je ne l'ai plus revue depuis ce soir-là."
+    reveal:"On avait acheté la même, Lily et moi, au même vide-dressing en janvier. Elle l'a même raconté un jour dans une story, en rigolant. J'ai rangé la mienne au fond du placard et je ne l'ai pas revue depuis ce soir-là.",
+    proof:{ caption:PREUVES.photoDesc, img:PREUVES.photoImg }
   },
   {
     time:"la voix sur le vocal",
     claim:"Je croyais entendre Lily dire qu'elle avait peur d'Antoine, qu'il venait la nuit.",
-    reveal:"En réécoutant une troisième fois, au casque, il y a un souffle avant chaque phrase que je reconnais. C'est le mien. Ce n'est pas un vocal qu'elle m'a envoyé. C'est un vocal que je me suis envoyé à moi-même, et que j'ai classé dans son dossier."
+    reveal:"À la troisième écoute, au casque, j'entends un souffle avant chaque phrase. Je le reconnais : c'est le mien. Ce vocal, Lily ne me l'a pas envoyé. Je me le suis envoyé moi-même, puis je l'ai rangé dans son dossier.",
+    proof:{ title:"memo_vocal_0007 — transcription", text:PREUVES.audioTranscript }
   },
   {
     time:"le prénom à moitié effacé",
-    claim:"Je croyais que le brouillon griffonné — « ne faites confiance à... » — désignait Antoine, ou un inconnu.",
-    reveal:"Le prénom gratté au dos de la page, presque illisible, je le reconnais quand même. C'est le mien. C'est celui qu'elle criait dans la rue, en mars, en me demandant d'arrêter."
+    claim:"Je croyais que le brouillon, « ne faites confiance à... », désignait Antoine, ou un inconnu.",
+    reveal:"Au dos de la page, le prénom gratté est presque illisible. Je le reconnais quand même. C'est le mien. C'est celui qu'elle criait dans la rue, en mars, quand elle me demandait d'arrêter.",
+    proof:{ title:"Brouillons", text:BROUILLON_TEXT + "\n\n" + BROUILLON_HINT }
   }
 ];
 
@@ -344,22 +348,22 @@ const HEAVY_MEMORY_NOTE = {
   date:"23 mars — jamais montré à personne",
   author:"lily",
   locked:true,
-  text:"Je n'écris pas ça pour qu'on me plaigne, je l'efface presque aussitôt de partout ailleurs. Cette nuit-là, dans ma chambre, j'ai dit non, plusieurs fois, et ça n'a pas suffi à faire s'arrêter ma meilleure amie. Elle dit que j'ai mal compris, que je dramatise. Je ne sais plus qui croire, même plus moi. Mais j'ai froid, maintenant, dès qu'elle me touche, et je n'ose le dire à personne d'autre qu'à cette page."
+  text:"Je n'écris pas ça pour qu'on me plaigne. Je l'efface de partout ailleurs. Cette nuit-là, dans ma chambre, j'ai dit non plusieurs fois, et ma meilleure amie ne s'est pas arrêtée. Elle dit que j'ai mal compris, que j'exagère. Je ne sais plus qui croire, moi non plus. Mais j'ai froid dès qu'elle me touche, et je ne peux le dire qu'à cette page."
 };
 
 /* ---------- Fin révisée : implicite, aucune méthode décrite ---------- */
 const ENDING2 = {
-  vibrate:"Le téléphone vibre. Une fois. Doucement, cette fois.",
-  calm:"Plus aucun grattement à la porte. Plus aucun pas dehors. Le silence est presque confortable.",
+  vibrate:"Le téléphone vibre. Une fois, doucement cette fois.",
+  calm:"Plus de grattement à la porte. Plus de pas dehors. Le silence est presque doux.",
   line1:"Je rouvre la conversation avec Lily. Il n'y a plus rien à y trouver. Je le sais.",
-  line2:"J'écris quand même. Lettre par lettre, sans trembler, pour la première fois depuis des jours.",
+  line2:"J'écris quand même, lettre par lettre. Mes mains ne tremblent plus, pour la première fois depuis des jours.",
   draftText:"j'arrive.",
   line3:"Mon pouce reste au-dessus du bouton d'envoi. Longtemps.",
-  line4:"Ma respiration ralentit, se fait plus large, plus lente, comme avant de plonger.",
-  line5:"Je repose le téléphone sur la table, écran allumé, message non envoyé.",
+  line4:"Ma respiration ralentit. Elle devient plus large, comme avant de plonger.",
+  line5:"Je pose le téléphone sur la table, écran allumé, message non envoyé.",
   line6:"Je ne bouge plus.",
   line7:"…",
-  screenOff:"Faute de mouvement, l'écran s'éteint tout seul."
+  screenOff:"Comme je ne touche plus à rien, l'écran s'éteint tout seul."
 };
 
 /* ---------- Révélation finale : dernier visuel plein écran après le monologue ---------- */
@@ -375,21 +379,21 @@ const FINAL_REVEAL = {
 const FINAL_MONOLOGUE = [
   {
     lines:[
-      "Je suis assise par terre. Le téléphone a glissé de ma main, écran fissuré, à quelques centimètres de moi.",
-      "La porte est grande ouverte. Personne dans le couloir. Juste la lumière du palier qui clignote, et un courant d'air froid qui remonte le long de ma nuque.",
-      "Je devrais avoir peur. Je devrais crier, courir, appeler quelqu'un.",
-      "Mais je reste là, à regarder mes mains trembler. Ce n'est plus de la peur. C'est autre chose — quelque chose qui remonte d'avant, que mon corps semble mieux se rappeler que moi."
+      "Je suis assise par terre. Le téléphone a glissé de ma main, l'écran fissuré, à quelques centimètres.",
+      "La porte est grande ouverte. Personne dans le couloir. La lumière du palier clignote, un courant d'air froid me remonte dans la nuque.",
+      "Je devrais avoir peur. Crier, courir, appeler quelqu'un.",
+      "Je regarde mes mains trembler. Ce n'est plus de la peur. C'est plus ancien que ça, et mon corps s'en souvient mieux que moi."
     ],
     pauses:[2800, 3400, 2600, 3800],
     breathe:2600
   },
   {
     lines:[
-      "Je revois Lily. Pas celle du cercueil. Celle d'avant — celle qui riait en me traitant d'idiote, qui me poussait l'épaule pour rigoler.",
-      "Et puis Lily qui n'a plus ri du tout. Qui a reculé d'un pas, sans un mot.",
-      "Il y a un moment, entre ces deux images, que je n'arrive pas à regarder en face. Un moment que ma mémoire a rangé quelque part et fermé à clé.",
+      "Je revois Lily. Pas celle du cercueil. Celle d'avant, qui riait en me traitant d'idiote, qui me poussait l'épaule pour rigoler.",
+      "Puis Lily qui ne rit plus. Elle recule d'un pas, sans un mot.",
+      "Entre ces deux images, il y a un moment que je n'arrive pas à regarder. Ma mémoire l'a rangé quelque part et a fermé à clé.",
       "« T'es sérieuse ? »",
-      "Sa voix a craqué sur ce mot-là. Ça, je m'en souviens. Le reste est flou, comme une photo bougée."
+      "Sa voix a cassé sur ce mot-là. Ça, je m'en souviens. Le reste est flou, comme une photo bougée."
     ],
     clsList:[null,null,null,'quote',null],
     pauses:[3000, 2400, 3400, 2800, 3400],
@@ -397,10 +401,10 @@ const FINAL_MONOLOGUE = [
   },
   {
     lines:[
-      "Je me souviens de mains qui essaient de repousser quelque chose. Les miennes ? Les siennes ? Je ne sais plus, dans ce souvenir, à qui elles appartiennent.",
-      "Elle a pleuré sans bruit. Pas de sanglots — juste des larmes, comme si elle avait déjà accepté quelque chose que je refuse encore de nommer.",
+      "Je me souviens de mains qui repoussent quelque chose. Les miennes ? Les siennes ? Dans ce souvenir, je ne sais plus à qui elles appartiennent.",
+      "Elle pleurait sans bruit. Pas de sanglots, seulement des larmes, comme si elle avait déjà accepté ce que je refuse encore de nommer.",
       "« Pourquoi ? »",
-      "Un mot soufflé plus qu'il n'a été dit. Je n'ai pas de réponse. Je n'en ai jamais eu."
+      "Elle l'a soufflé plus qu'elle ne l'a dit. Je n'avais pas de réponse. Je n'en ai toujours pas."
     ],
     clsList:[null,null,'quote',null],
     pauses:[3400, 3200, 2800, 3600],
@@ -408,12 +412,12 @@ const FINAL_MONOLOGUE = [
   },
   {
     lines:[
-      "Elle est montée sur le toit. Ou c'est moi. Le souvenir se dédouble, se superpose, comme deux photos prises au même endroit à des années d'écart.",
-      "Le vent. Le bord. Quelqu'un qui sourit — pas d'un sourire heureux. Un sourire fini.",
+      "Elle est montée sur le toit. Ou c'est moi. Le souvenir se dédouble, deux photos prises au même endroit à des années d'écart.",
+      "Le vent. Le bord. Quelqu'un sourit, mais pas d'un sourire heureux. Un sourire qui a renoncé.",
       "« On n'en parle pas. Ça n'a jamais eu lieu. »",
-      "Je tends la main. Ou c'est elle qui la tend vers moi. Je ne sais plus, dans ce souvenir, laquelle des deux était censée retenir l'autre.",
+      "Je tends la main. Ou c'est elle. Je ne sais plus laquelle des deux devait retenir l'autre.",
       "« Je t'aimais. »",
-      "Un pas en arrière. Le vide qui accueille, patient, comme s'il attendait ça depuis le début."
+      "Un pas en arrière. Le vide."
     ],
     clsList:[null,null,'quote',null,'quote',null],
     pauses:[3200, 3000, 3200, 3400, 2800, 4000],
@@ -421,10 +425,10 @@ const FINAL_MONOLOGUE = [
   },
   {
     lines:[
-      "Le téléphone vibre encore contre le sol. Je le ramasse. L'écran est fendu, mais le message est lisible.",
+      "Le téléphone vibre encore contre le sol. Je le ramasse. L'écran est fendu, mais je lis le message.",
       "« Il n'y a jamais eu personne d'autre. »",
-      "Je regarde mes mains. La porte ouverte. Le vide du couloir.",
-      "Je ne sais pas ce que ça veut dire. Ou je le sais, et je n'ai simplement plus la force de me le dire avec des mots."
+      "Je regarde mes mains. La porte ouverte. Le couloir vide.",
+      "Je ne sais pas ce que ça veut dire. Ou je le sais, et je n'ai plus la force de me le dire avec des mots."
     ],
     clsList:[null,'quote',null,null],
     pauses:[3000, 3400, 2800, 4200],
@@ -433,11 +437,11 @@ const FINAL_MONOLOGUE = [
   },
   {
     lines:[
-      "Je me relève. Lentement. Comme si mon corps avait déjà pris une décision que ma tête découvre seulement maintenant.",
-      "Je marche vers la fenêtre. L'air froid touche mon visage avant même que je l'ouvre.",
-      "Le vide, en bas, ne me fait plus peur. C'est presque un soulagement, de ne plus avoir à choisir entre me souvenir et oublier.",
-      "Quelque part, j'espère qu'elle m'attend.",
-      "L'écran du téléphone s'éteint tout seul, dans le noir de la pièce."
+      "Je me relève, lentement. Mon corps a l'air d'avoir déjà décidé quelque chose que ma tête découvre à peine.",
+      "Je marche jusqu'à la fenêtre. L'air froid me touche le visage avant que je l'ouvre.",
+      "En bas, la rue est vide. Je ne choisis plus entre me souvenir et oublier.",
+      "Je me demande si elle m'attend.",
+      "Dans la pièce noire, l'écran du téléphone s'éteint tout seul."
     ],
     pauses:[3200, 3000, 3800, 3400, 4000],
     breathe:2000
